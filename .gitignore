@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.local
+
+# IDE & Editor files
+.vscode/
+.idea/
+
+# Database / Vector store cache
+vectorstore/chroma_db/
+*.chroma
+
+# Logs & temp
+*.log
+.DS_Store
+dist/
+build/
